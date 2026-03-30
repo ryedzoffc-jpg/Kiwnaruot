@@ -1,0 +1,14 @@
+{
+  "name": "c2-server",
+  "version": "1.0.0",
+  "description": "C2 Server for RAT",
+  "main": "api/log.js",
+  "scripts": {
+    "start": "node api/log.js"
+  },
+  "keywords": ["c2", "rat"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
